@@ -11,7 +11,7 @@ console.log("JWT SECRET LOADED:",Boolean(process.env.JWT_SECRET));
 
 //app config
 const app = express ()
-const port =  process.env.port || 4000 ;
+const port =  process.env.PORT || 4000 ;
 
 
 // middleware
