@@ -50,7 +50,7 @@ const placeOrder = async (req,res) => {
             receipt:newOrder._id.toString()
    
         })
-        res.json({success:true,order:order,key:process.env.Razorpay_KEY_ID, orderId:newOrder._id})
+        res.json({success:true,order:order,key:process.env.RAZORPAY_KEY_ID, orderId:newOrder._id})
  
     }catch(error){
         console.log(error);
