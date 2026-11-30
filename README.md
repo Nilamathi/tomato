@@ -40,10 +40,18 @@ Food-Delivery/
 
 🚀 Open in Browser
 https://tomato-frontend-0zkc.onrender.com
+
 https://tomato-admin-gxyi.onrender.com
+
 https://tomato-backend-y4rp.onrender.com/
 
-Screenshots are provided in screenshot folder Screenshot 2026-11-24 193355 Screenshot 2026-11-24 193333 Screenshot 2026-11-24 193504 Screenshot 2026-11-24 193434 Screenshot 2026-11-24 193415
+Screenshots are provided 
+<img width="1309" height="673" alt="Screenshot 2026-11-24 193333" src="https://github.com/user-attachments/assets/b760a903-9216-4d7d-bfe2-eb3dd9a8127b" />
+<img width="1172" height="624" alt="Screenshot 2026-11-24 193504" src="https://github.com/user-attachments/assets/56b54a2b-7ea5-4da5-9155-9d14a013b1ee" />
+<img width="1278" height="540" alt="Screenshot 2026-11-24 193434" src="https://github.com/user-attachments/assets/8972a0f6-52b6-401a-aff0-71d66f7f86f9" />
+<img width="846" height="367" alt="Screenshot 2026-11-24 193415" src="https://github.com/user-attachments/assets/a3dbad59-9997-48a6-8850-e6dc4b698ab2" />
+<img width="1278" height="621" alt="Screenshot 2026-11-24 193355" src="https://github.com/user-attachments/assets/82f096f1-0a0a-4eb5-b4d2-13abc29b502f" />
+
 
 🔮 Future Enhancements
 
