@@ -1,4 +1,4 @@
-🍔 Food Delivery Website
+🍔 Food Delivery Website [Grand Kitchen]
 
 📌 Project Description The "Food Delivery Website" is a web-based application designed to make online food ordering simple, convenient, and user-friendly. Users can explore food items, browse menus, add products to their cart, and place food orders online.
 
@@ -21,6 +21,7 @@ Add items to the shopping cart.
 Review the cart and total price.
 Proceed to checkout.
 Place the order.
+
 📂 Project Structure
 
 Food-Delivery/
@@ -55,12 +56,16 @@ Screenshots are provided
 
 🔮 Future Enhancements
 
-Online payment gateway integration.
 Real-time order tracking.
+
 Restaurant management dashboard.
+
 Customer reviews and ratings.
+
 Delivery partner tracking.
+
 Order history and notifications.
+
 
 👩‍💻 Developer 
 NilaMathi J
